@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: white;
+  /* --head-text: #32325D;
+  --text:#525F7F;
+  --soft-text: #8898AA; */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* color: (var(--text)); */
+  background: var(--bg);
+  font-size: 16px;
+}
+
+main {
+  @apply text-textc w-full;
+}
+
+.rdp-vhidden {
+  @apply hidden;
+}
+
+@layer components {
+  .sidebar {
+    @apply p-5 h-screen w-72 bg-white  border-gray-200 transition-all duration-300 ease-in-out overflow-y-auto;
+  }
+
+  .collapsed {
+    @apply w-20;
+  }
+
+  .toggleButton {
+    @apply p-2 text-textc hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500;
+  }
+
+  .menuList {
+    @apply flex flex-col justify-center py-3;
+  }
+
+  .menuItem {
+    @apply flex p-2 items-center 
+      h-16 font-medium 
+      text-textc rounded-t-lg;
+  }
+
+  .menuItem:hover {
+    @apply hover:bg-active hover:text-textc;
+  }
+
+  .activeItem {
+    @apply flex items-center 
+      h-16 font-bold
+      bg-active
+      text-textc rounded-md;
+  }
+
+  .menuLink {
+    @apply w-full flex items-center;
+  }
+
+  .iconOnly {
+    @apply flex justify-center items-center text-xl h-12;
+  }
+}
+
+.shadow-custom {
+  @apply shadow-lg;
+  box-shadow:
+    0 4px 6px #1fb97826,
+    0 8px 15px #29886026;
+}
+.manrope {
+  font-family: 'Manrope', sans-serif;
+}
+
+.custom-table-row:hover {
+  background-color: #e5e7eb;
+}
+
+.custom-table-footer {
+  background-color: #f3f4f6;
+  color: #374151;
+}
+
+.custom-table-head {
+  background-color: #f6f9fc;
+}
+
+.custom-table-cell {
+  border-bottom: 0.5px solid #e9ecef;
+}
+
+.custom-table-row {
+  border-bottom: 0.5px solid #e9ecef;
+}

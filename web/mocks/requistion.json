@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "description": "Request for a new laptop",
+    "destination": "IT",
+    "requestStatus": "pending",
+    "dateRequested": "2021-01-01"
+  },
+  {
+    "id": "2",
+    "description": "Request for a new laptop",
+    "destination": "IT",
+    "requestStatus": "approved",
+    "dateRequested": "2021-01-01"
+  },
+  {
+    "id": "3",
+    "description": "Request for a new laptop",
+    "destination": "IT",
+    "requestStatus": "released",
+    "dateRequested": "2021-01-01"
+  }
+]

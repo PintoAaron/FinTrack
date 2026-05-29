@@ -1,0 +1,4 @@
+npm run ts-check
+npm run lint
+npx prettier --write .
+git add .
